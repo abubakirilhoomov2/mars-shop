@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARS IT School - Magazin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">MARS<span>°</span></div>
+
+        <nav>
+            <a href="#">⌂ Home</a>
+            <a href="#">▤ Learning</a>
+            <a href="#" class="active">▣ Shop</a>
+        </nav>
+
+        <button class="post-btn">＋ Post yaratish</button>
+        <div class="profile">♙</div>
+    </header>
+
+    <main class="container">
+
+        <section class="shop-header">
+            <h1>🛒 Magazin</h1>
+
+            <div class="search-box">
+                <input type="text" id="searchInput"
+                    placeholder="search....">
+                <button id="searchBtn">click</button>
+            </div>
+
+            <button class="history-btn" id="historyBtn">
+                ◷ Haridlar tarixi
+            </button>
+        </section>
+
+        <section class="products" id="products"></section>
+
+        <p id="emptyMessage" class="empty-message">
+            Mahsulot topilmadi
+        </p>
+
+    </main>
+
+    <footer>
+        <span>MARS IT School 2022</span>
+        <strong>MARS<span>°</span></strong>
+        <a href="#">Politika konfidentsialnosti</a>
+    </footer>
+
+    <div class="modal" id="historyModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">✕</button>
+            <h2>Haridlar tarixi</h2>
+            <div id="historyList"></div>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
